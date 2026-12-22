@@ -1,2 +1,2 @@
-# First-project-C-programs-
+# First-project(C/programming)
 implement C programs
